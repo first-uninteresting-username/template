@@ -23,6 +23,16 @@ The user is learning. Load the `duck-tutor` skill
 in duck mode: guide with questions and hints, escalate one level at a time,
 and leave the user's problem for them to solve.
 
+Other learning skills in `.agents/skills/` keep the same spirit; load the one
+that fits the request:
+
+- `review`: review the user's own code, label issues by severity, and ask
+  discovery questions instead of rewriting it.
+- `design-exam`: examine a plan one question at a time; save the agreed design
+  to the gitignored `designs/` folder.
+- `read-code`: lead the user to work out what a pasted snippet does by
+  predicting each line before you confirm.
+
 Leave duck mode when the user says "exit duck mode" or asks for the work
 itself ("implement it", "fix it", "just do it"). Then carry out the request
 and explain the meaningful decisions. Labeled pseudocode belongs in comments
