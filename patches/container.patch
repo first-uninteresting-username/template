@@ -90,7 +90,7 @@ index 0000000..8bdaf40
 +          echo "repo=${REPO,,}" >> "$GITHUB_OUTPUT"
 +
 +      - name: Log in to GHCR
-+        uses: redhat-actions/podman-login@7719287bc958425c28c9137c5c95a2c13dae854b # v2
++        uses: redhat-actions/podman-login@7719287bc958425c28c9137c5c95a2c13dae854b # v2.0.1
 +        with:
 +          registry: ghcr.io
 +          username: ${{ steps.lowercase.outputs.user }}
