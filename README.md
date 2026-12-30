@@ -29,6 +29,10 @@ A template repository
 
 <!-- How someone uses the project once it's running. Include controls for games. -->
 
+## Installation
+
+<!-- How someone gets the project: package registry, release download, store link. -->
+
 ## Running locally
 
 This project uses [devenv](https://devenv.sh) for its development environment.
