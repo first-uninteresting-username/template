@@ -1,6 +1,11 @@
 {pkgs, ...}: {
   packages = [pkgs.git];
 
+  # Claude Code in ~/Agents, so it does not load this repository's AGENTS.md and skills.
+  scripts.cclaude.exec = ''
+    cd "$HOME/Agents" && exec claude "$@"
+  '';
+
   git-hooks.hooks = {
     check-added-large-files.enable = true;
     check-merge-conflicts.enable = true;
