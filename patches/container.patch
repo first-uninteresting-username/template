@@ -1,4 +1,4 @@
-From 32bba94b3c69a5fb57e6827f263c8fac0af57a1d Mon Sep 17 00:00:00 2001
+From d16e71125550f406955f17470738e0254cba89b3 Mon Sep 17 00:00:00 2001
 From: first-uninteresting-username <janekmusin@proton.me>
 Date: Sat, 19 Dec 2026 18:21:12 +0100
 Subject: [PATCH] feat: add container build and relicense under AGPL-3.0
@@ -133,7 +133,7 @@ index fb43518..5118f9f 100644
 +# Container secrets
 +.env
 diff --git a/AGENTS.md b/AGENTS.md
-index 0f47775..4040b46 100644
+index 089a6d4..8a3b9ee 100644
 --- a/AGENTS.md
 +++ b/AGENTS.md
 @@ -54,12 +54,12 @@ or docstrings, never in executable code.
