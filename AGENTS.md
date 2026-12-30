@@ -64,10 +64,10 @@ or docstrings, never in executable code.
   section honest if you contribute substantial work.
 - `patches/executable.patch` is optional: it adds a workflow that builds
   executables for Linux, macOS and Windows and publishes them as a GitHub
-  release on every `v*` tag. It is written for Rust; other languages need a
-  different toolchain and build step. Apply it with
-  `git am -3 patches/executable.patch` only when the user asks. The same
-  Renovate and whitespace rules as for `container.patch` apply.
+  release on every `v*` tag. It is not tied to a language: after applying it,
+  fill in the `<placeholders>` in the toolchain, build and package sections.
+  Apply it with `git am -3 patches/executable.patch` only when the user asks.
+  The same Renovate and whitespace rules as for `container.patch` apply.
 
 ## Working approach
 
